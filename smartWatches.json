@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "brand": "Apple",
+    "model": "Watch Series 9",
+    "price": 399,
+    "features": ["Heart Rate", "ECG", "Blood Oxygen", "GPS", "Water Resistant"],
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "brand": "Samsung",
+    "model": "Galaxy Watch 6",
+    "price": 349,
+    "features": ["Sleep Tracking", "Body Composition", "GPS", "LTE", "ECG"],
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "brand": "Garmin",
+    "model": "Venu 3",
+    "price": 449,
+    "features": ["Pulse Ox", "Body Battery", "GPS", "Music Storage"],
+    "inStock": false
+  },
+  {
+    "id": 4,
+    "brand": "Fitbit",
+    "model": "Sense 2",
+    "price": 299,
+    "features": ["Stress Tracking", "Heart Rate", "Voice Assistant"],
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "brand": "Fossil",
+    "model": "Gen 6",
+    "price": 299,
+    "features": ["SpO2", "Alexa Built-in", "Fast Charging"],
+    "inStock": false
+  },
+  {
+    "id": 6,
+    "brand": "Amazfit",
+    "model": "GTR 4",
+    "price": 199,
+    "features": ["Dual-Band GPS", "Sleep Monitoring", "120 Sports Modes"],
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "brand": "Huawei",
+    "model": "Watch GT 4",
+    "price": 229,
+    "features": ["Long Battery", "Heart Rate", "Sleep Tracker"],
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "brand": "TicWatch",
+    "model": "Pro 5",
+    "price": 349,
+    "features": ["Dual Display", "Long Battery", "Wear OS"],
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "brand": "Withings",
+    "model": "ScanWatch",
+    "price": 279,
+    "features": ["Medical-Grade ECG", "Sleep Apnea Detection"],
+    "inStock": false
+  },
+  {
+    "id": 10,
+    "brand": "Mobvoi",
+    "model": "TicWatch E3",
+    "price": 199,
+    "features": ["Fitness Tracking", "Wear OS", "Google Assistant"],
+    "inStock": true
+  }
+]
